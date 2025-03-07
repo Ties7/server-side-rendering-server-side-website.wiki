@@ -22,7 +22,7 @@ playlist: https://www.youtube.com/watch?v=A89FMtIkWKc&list=PLYqtAmY412HfORQbAS0G
 Ik heb vandaag mensen geholpen met hun code vragen en wat mensen hebben mij geholpen met wat vragen. Daarna heb ik lekker 45min in de zon gezeten en ben daarna verder gegaan aan de html van de website voor de opdrachtgever.
 Om 1 uur hadden we een we love web van Cassie Evans. Ik heb mijn notities omgezet tot een kleine samenvatting van het college:
 
-Cassie Evans die bij GSAP werkt. Ze vertelde over GSAP wat een grote animatiebibliotheek is waarmee je eigenlijk alles kunt animeren. Omdat het zo uitgebreid is kan het wat veel zijn. Maar het is een hele efficiënte tool wat veel tijd en geklooi scheelt.
+Cassie Evans die bij GSAP werkt. Ze vertelde over GSAP wat een grote animatielibrary is waarmee je eigenlijk alles kunt animeren. Omdat het zo uitgebreid is kan het wat veel zijn. Maar het is een hele efficiënte tool wat veel tijd en geklooi scheelt.
 
 Ze legde uit dat GSAP je veel controle geeft over animaties waardoor je ze helemaal kunt customizen. Ze vergeleek GSAP met een gereedschapskist vol handige tools waarbij performance een grote rol speelt. Dit betekent dat de animaties niet alleen mooi, maar ook snel en soepel zijn. Performance is daarom ook heel belangrijk bij gsap.
 
