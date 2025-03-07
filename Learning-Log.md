@@ -17,3 +17,18 @@ Daarvan heb ik geleerd wat een uml diagram is en Viresh heeft mijn beter uitgele
 Vandaag ben ik verder gegaan met de voorbereiding voor mijn herkansing.
 En ook heb ik wat programmeer video's op youtube gekeken. 
 playlist: https://www.youtube.com/watch?v=A89FMtIkWKc&list=PLYqtAmY412HfORQbAS0GbtvbP92y5cT_9
+
+7/3
+Ik heb vandaag mensen geholpen met hun code vragen en wat mensen hebben mij geholpen met wat vragen. Daarna heb ik lekker 45min in de zon gezeten en ben daarna verder gegaan aan de html van de website voor de opdrachtgever.
+Om 1 uur hadden we een we love web van Cassie Evans. Ik heb mijn notities omgezet tot een kleine samenvatting van het college:
+
+Cassie Evans die bij GSAP werkt. Ze vertelde over GSAP wat een grote animatiebibliotheek is waarmee je eigenlijk alles kunt animeren. Omdat het zo uitgebreid is kan het wat veel zijn. Maar het is een hele efficiënte tool wat veel tijd en geklooi scheelt.
+
+Ze legde uit dat GSAP je veel controle geeft over animaties waardoor je ze helemaal kunt customizen. Ze vergeleek GSAP met een gereedschapskist vol handige tools waarbij performance een grote rol speelt. Dit betekent dat de animaties niet alleen mooi, maar ook snel en soepel zijn. Performance is daarom ook heel belangrijk bij gsap.
+
+Een van haar favoriete dingen van GSAP is GSAP Utils wat een verzameling handige hulpmiddelen zijn die animaties nog makkelijker maken. Ook zei ze dat ease het belangrijkste van animaties is (de manier waarop een animatie verstelt/vertraagt).
+
+Ten slotte had ze het over functies zoals matchmedia voor responsive animaties, een helper function die het programmeren makkelijker maakt, zoals het genereren van willekeurige waarden en herbruikbare animaties. En als laatste over container animations waarmee je animaties kunt groeperen.
+
+Ik heb best veel geleerd, ik wist namelijk niet eens wat GSAP was, ik had er ook nog nooit van gehoord. Ik ben best benieuwd hoe je dit dan zou moeten toepassen, dus hoe je ook daadwerkelijk iets complex makkelijker kan animeren door GSAP te gebruiken. Het engels luisteren ging goed en begreep eigenlijk alles, alleen was het bijhouden wat ze zei in mijn notities eerst ff een uitdaging, omdat ik het eerst helemaal ging vertalen. Uiteindelijk heb ik het gewoon in het engels opgeschreven.
+---
