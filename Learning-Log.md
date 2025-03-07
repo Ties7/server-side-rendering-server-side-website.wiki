@@ -31,4 +31,3 @@ Een van haar favoriete dingen van GSAP is GSAP Utils wat een verzameling handige
 Ten slotte had ze het over functies zoals matchmedia voor responsive animaties, een helper function die het programmeren makkelijker maakt, zoals het genereren van willekeurige waarden en herbruikbare animaties. En als laatste over container animations waarmee je animaties kunt groeperen.
 
 Ik heb best veel geleerd, ik wist namelijk niet eens wat GSAP was, ik had er ook nog nooit van gehoord. Ik ben best benieuwd hoe je dit dan zou moeten toepassen, dus hoe je ook daadwerkelijk iets complex makkelijker kan animeren door GSAP te gebruiken. Het engels luisteren ging goed en begreep eigenlijk alles, alleen was het bijhouden wat ze zei in mijn notities eerst ff een uitdaging, omdat ik het eerst helemaal ging vertalen. Uiteindelijk heb ik het gewoon in het engels opgeschreven.
----
