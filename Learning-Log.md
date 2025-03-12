@@ -33,6 +33,7 @@ Ten slotte had ze het over functies zoals matchmedia voor responsive animaties, 
 Ik heb best veel geleerd, ik wist namelijk niet eens wat GSAP was, ik had er ook nog nooit van gehoord. Ik ben best benieuwd hoe je dit dan zou moeten toepassen, dus hoe je ook daadwerkelijk iets complex makkelijker kan animeren door GSAP te gebruiken. Het engels luisteren ging goed en begreep eigenlijk alles, alleen was het bijhouden wat ze zei in mijn notities eerst ff een uitdaging, omdat ik het eerst helemaal ging vertalen. Uiteindelijk heb ik het gewoon in het engels opgeschreven.
 
 12/3
+
 filteren op naam: https://fdnd.directus.app/items/person/?sort=name
 
 filteren op naam die begint met d: https://fdnd.directus.app/items/person/?fields=name&filter[name][_istarts_with]=d
