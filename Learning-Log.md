@@ -31,3 +31,11 @@ Een van haar favoriete dingen van GSAP is GSAP Utils wat een verzameling handige
 Ten slotte had ze het over functies zoals matchmedia voor responsive animaties, een helper function die het programmeren makkelijker maakt, zoals het genereren van willekeurige waarden en herbruikbare animaties. En als laatste over container animations waarmee je animaties kunt groeperen.
 
 Ik heb best veel geleerd, ik wist namelijk niet eens wat GSAP was, ik had er ook nog nooit van gehoord. Ik ben best benieuwd hoe je dit dan zou moeten toepassen, dus hoe je ook daadwerkelijk iets complex makkelijker kan animeren door GSAP te gebruiken. Het engels luisteren ging goed en begreep eigenlijk alles, alleen was het bijhouden wat ze zei in mijn notities eerst ff een uitdaging, omdat ik het eerst helemaal ging vertalen. Uiteindelijk heb ik het gewoon in het engels opgeschreven.
+
+12/3
+filteren op naam: https://fdnd.directus.app/items/person/?sort=name
+filteren op naam die begint met d: https://fdnd.directus.app/items/person/?fields=name&filter[name][_istarts_with]=d
+filteren op naam die begint met d of k: https://fdnd.directus.app/items/person/?fields=name&filter={%22_or%22:[{%22name%22:{%22_istarts_with%22:%22d%22}},{%22name%22:{%22_istarts_with%22:%22k%22}}]}
+filteren op naam en birthdate die iets hebben ingevuld: https://fdnd.directus.app/items/person/?fields=name,birthdate&filter[birthdate][_nnull]
+filteren op de naam en birthdate van mensen die in 2002 geboren zijn: https://fdnd.directus.app/items/person/?fields=name,birthdate&filter[year(birthdate)][_eq]=2002
+Haal een lijst van alle unieke fav_tag op, en laat zien hoeveel mensen die tag hebben: https://fdnd.directus.app/items/person/?fields=fav_tag&filter[fav_tag][_nnull]=true&aggregate[count]=*&groupBy=fav_tag
