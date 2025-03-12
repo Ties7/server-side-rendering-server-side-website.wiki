@@ -47,3 +47,10 @@ filteren op naam en birthdate die iets hebben ingevuld: https://fdnd.directus.ap
 filteren op de naam en birthdate van mensen die in 2002 geboren zijn: https://fdnd.directus.app/items/person/fields=name,birthdate&filter[year(birthdate)][_eq]=2002
 
 Haal een lijst van alle unieke fav_tag op, en laat zien hoeveel mensen die tag hebben: https://fdnd.directus.app/items/person/?fields=fav_tag&filter[fav_tag][_nnull]=true&aggregate[count]=*&groupBy=fav_tag
+
+
+date: Je kan de datum filteren met dit (date: "%a, %b %d, %y"), ook kan je ook de tijd tonen door (%H:%M) te gebruiken.
+downcase: met downcase kan je woorden/zinnen omzetten naar alleen kleine letters ({{ "Ties Beeftink" | downcase }}, dit word dan ties beeftink)
+remove-first: 
+times
+round
