@@ -40,6 +40,8 @@ filteren op naam die begint met d: https://fdnd.directus.app/items/person/?field
 
 filteren op naam die begint met d of k: https://fdnd.directus.app/items/person/?fields=name&filter={%22_or%22:[{%22name%22:{%22_istarts_with%22:%22d%22}},{%22name%22:{%22_istarts_with%22:%22k%22}}]}
 
+https://fdnd.directus.app/items/person/?fields=name&filter[_or][0][name][_starts_with]=D&filter[_or][1][name][_starts_with]=k
+
 filteren op naam en birthdate die iets hebben ingevuld: https://fdnd.directus.app/items/person/?fields=name,birthdate&filter[birthdate][_nnull]
 
 filteren op de naam en birthdate van mensen die in 2002 geboren zijn: https://fdnd.directus.app/items/person/fields=name,birthdate&filter[year(birthdate)][_eq]=2002
