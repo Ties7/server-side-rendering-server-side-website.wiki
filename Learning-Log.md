@@ -54,3 +54,7 @@ downcase: met downcase kan je woorden/zinnen omzetten naar alleen kleine letters
 remove-first: 
 times
 round
+
+14/3
+wat gaat goed in de studio en wat minder? Het met andere samenwerken gaat goed, daar is de opstelling goed voor. Het zelfstandig werken is alleen wel lastiger doordat je in een redelijk grote ruimte zit zonder muren of schermen. Ook stinkt het vaak hier en veel direct zonlicht komt er niet binnen.
+
