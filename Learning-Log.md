@@ -58,3 +58,7 @@ round
 14/3
 wat gaat goed in de studio en wat minder? Het met andere samenwerken gaat goed, daar is de opstelling goed voor. Het zelfstandig werken is alleen wel lastiger doordat je in een redelijk grote ruimte zit zonder muren of schermen. Ook stinkt het vaak hier en veel direct zonlicht komt er niet binnen.
 
+17/3
+1. bepaal eerst de core functionality van wat je gaat maken.
+2. Bouw de functionaliteit met de simpelste techniek (html, klein beetje mobile first css)
+3. Voeg daarna extra enhancements toe met css en client-side js, om de user experience te verbeteren.
