@@ -62,3 +62,8 @@ wat gaat goed in de studio en wat minder? Het met andere samenwerken gaat goed, 
 1. bepaal eerst de core functionality van wat je gaat maken.
 2. Bouw de functionaliteit met de simpelste techniek (html, klein beetje mobile first css)
 3. Voeg daarna extra enhancements toe met css en client-side js, om de user experience te verbeteren.
+
+24/3
+Ik heb vandaag in codepen een text en audio element uitgewerkt rekening houdend met de core functionalities.
+https://codepen.io/TiesBeeftink/pen/xbxzjoz
+
