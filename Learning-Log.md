@@ -63,7 +63,27 @@ wat gaat goed in de studio en wat minder? Het met andere samenwerken gaat goed, 
 2. Bouw de functionaliteit met de simpelste techniek (html, klein beetje mobile first css)
 3. Voeg daarna extra enhancements toe met css en client-side js, om de user experience te verbeteren.
 
+19/3
+Vandaag heb ik geleerd over ui states. Daarbij is het belangrijk om goede feedback en feedforward te hebben zodat de gebruiker weet wat er gebeurd op de website (labels, button states etc)(
+Ik ga eerst de empty state maken en later wil ik ook de loading state toevoegen.
+
 24/3
 Ik heb vandaag in codepen een text en audio element uitgewerkt rekening houdend met de core functionalities.
 https://codepen.io/TiesBeeftink/pen/xbxzjoz
+Ook heb ik de progressive enhancement deeltaak voor een deel al afgekregen.
 
+26/3
+Ik heb nog beter geleerd wat progressive enhancement is. Het heeft 3 stappen, de core functionality bepalen, bouwen met simpelste html dat het werkt, extra enhancements toevoegen met css, js..
+Wat ik heel interessant vond was @support, hiermee kan je bepaalde css pas laten uitvoeren als de browser bepaalde css ondersteund. Hiermee kan je zorgen dat je website het altijd doet.  Ik heb daar zelf nog niet heel veel mee 
+
+28/3
+we <3 love web van Ischa Gast. Notes:
+## Ischa Gast
+toegankelijkheid
+hema niet toegankelijk met screenreader
+tim berners-lee: het internet is voor iedereen
+visuele, motorisch, auditief, cognitief, moe, oud
+gebruik correcte html, koppen structuur, goede links, goede focus styles, goed kleur contrast, 
+pas achter problemen komen als het getest word door mensen met beperking
+pagespeed insight, 
+tpgi voor contrast
