@@ -86,3 +86,83 @@ gebruik correcte html, koppen structuur, goede links, goede focus styles, goed k
 pas achter problemen komen als het getest word door mensen met beperking
 pagespeed insight, 
 tpgi voor contrast
+
+4/4
+Sprint 9
+
+1.Ik kan uitleggen wat NodeJS is en waarvoor het gebruikt wordt
+2
+https://github.com/Ties7/the-web-is-for-everyone-interactive-functionality/blob/main/server.js 
+2.Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt
+1
+3.Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js
+3
+https://github.com/Ties7/the-web-is-for-everyone-interactive-functionality?tab=readme-ov-file#installatie 
+4.Ik kan met commando’s in de terminal een Node JS project stoppen en starten
+2
+https://github.com/Ties7/the-web-is-for-everyone-interactive-functionality?tab=readme-ov-file#installatie 
+5.Ik weet waarom ik mijn Node JS project regelmatig moet herstarten en kan dit uitleggen
+2
+6.Ik heb een strategie voor debuggen in Node JS
+2
+https://github.com/Ties7/the-web-is-for-everyone-interactive-functionality/blob/main/server.js#L53 
+7.Ik kan uitleggen wat Express.js doet en waarom het nodig is om met NodeJS een website te bouwen
+1
+https://github.com/Ties7/the-web-is-for-everyone-interactive-functionality/blob/main/server.js#L58 
+8.Ik weet wat routes zijn en kan zelf een nieuwe route aanmaken
+3
+https://github.com/Ties7/the-web-is-for-everyone-interactive-functionality/blob/main/server.js#L48 
+9.Ik weet wat request en response argumenten zijn in een functie voor het laden van data
+1
+https://github.com/Ties7/the-web-is-for-everyone-interactive-functionality/blob/main/server.js#L48 
+10.Ik heb gebruik gemaakt van een request parameter om specifieke data te laden
+1
+https://github.com/Ties7/the-web-is-for-everyone-interactive-functionality/blob/main/server.js#L49 
+11.Ik kan uitleggen wat Liquid doet en waarom het nodig is om met Express.js een website te maken
+2
+https://github.com/Ties7/the-web-is-for-everyone-interactive-functionality/blob/main/views/stekjes.liquid 
+12.Ik weet hoe ik data naar Liquid verstuur om dit te gebruiken bij het renderen van een pagina
+3
+https://github.com/Ties7/the-web-is-for-everyone-interactive-functionality/blob/main/server.js#L33 
+13.Ik weet hoe ik Liquid filters toe kan passen en waar ik kan vinden hoe die werken
+2
+https://github.com/Ties7/the-web-is-for-everyone-interactive-functionality/blob/main/server.js#L27 
+14.Ik heb een nieuwe route gemaakt en nieuwe data meegegeven aan een Liquid view
+2
+https://github.com/Ties7/the-web-is-for-everyone-interactive-functionality/blob/main/server.js#L51 
+15.Ik weet waar een foreach loop voor gebruikt wordt en pas het toe in een Liquid view om HTML te renderen
+3
+https://github.com/Ties7/the-web-is-for-everyone-interactive-functionality/blob/main/views/stekjes.liquid#L26 
+16.Ik kan in Liquid een controle maken waarmee de avatar niet getoond wordt als deze niet in whois.fdnd.nl is ingevuld
+1
+
+17.Ik heb een strategie voor debuggen in Liquid
+2
+
+18.Ik kan data fetchen uit een REST API
+3
+https://github.com/Ties7/the-web-is-for-everyone-interactive-functionality/blob/main/server.js#L27 
+19.Ik snap het verschil tussen HTTP requests van de methodes GET en POST
+3
+https://github.com/Ties7/the-web-is-for-everyone-interactive-functionality/blob/main/server.js#L26 
+https://github.com/Ties7/the-web-is-for-everyone-interactive-functionality/blob/main/server.js#L58 
+20.Ik kan data uit een REST API filteren of sorteren
+1 / 2
+https://github.com/Ties7/the-web-is-for-everyone-interactive-functionality/blob/main/server.js#L51 
+21.Ik snap wat het async keyword doet in JavaScript code
+1
+
+22.Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON
+0
+
+23.Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten
+1
+https://github.com/Ties7/the-web-is-for-everyone-interactive-functionality/blob/main/views/stekjes.liquid#L50-L110 
+https://github.com/Ties7/the-web-is-for-everyone-interactive-functionality/blob/main/server.js 
+24.Ik kan formulier data die is ge-POST opslaan in een variabele op de server en gebruiken bij het renderen van een pagina
+1
+https://github.com/Ties7/the-web-is-for-everyone-interactive-functionality/blob/main/server.js#L58-L89  ???
+25.Ik kan formulier data die is ge-POST door middel van een POST of PATCH HTTP request opslaan in de REST API
+1
+https://github.com/Ties7/the-web-is-for-everyone-interactive-functionality/blob/main/server.js#L58-L89  ???
+
