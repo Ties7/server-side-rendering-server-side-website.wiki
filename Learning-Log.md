@@ -1,6 +1,5 @@
-#sprint 8
+#sprint 8 en 9
 
-### week 1
 3/3
 Ik heb vandaag een briefing en debriefing gedaan voor mijn nieuwe opdrachtgever. Daar heb ik geleerd om nog beter briefing vragen op te stellen.
 Ook heb ik mijn project klaargezet met node en liquid wat weer even puzzelen was met partials etc maar uiteindelijk is het gelukt.
